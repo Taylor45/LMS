@@ -1,0 +1,6 @@
+{
+  "name": "LMS Document Chatbot Builder",
+  "description": "An AI-powered chatbot builder that educators can train with their own local documentation files and embed seamlessly into learning management systems (LMS) for students.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
